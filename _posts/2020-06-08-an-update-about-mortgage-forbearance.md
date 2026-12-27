@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Real Estate
 excerpt: Here’s all the latest info about mortgage forbearance and the CARES Act.
+publish_as_a_podcast: true
+episode_description: Here’s all the latest info about mortgage forbearance and the CARES Act.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/An+Update+About+Mortgage+Forbearance.mp4
 pullquote:

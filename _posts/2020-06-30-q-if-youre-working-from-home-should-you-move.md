@@ -5,6 +5,8 @@ date: 2020-06-30 19:53:00
 tags:
   - Home Seller Tips
 excerpt: Here’s what homeowners have been telling me about working at home.
+publish_as_a_podcast: true
+episode_description: Here’s what homeowners have been telling me about working at home.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Q-+If+Youre+Working+From+Home%2C+Should+You+Move_.mp4
 pullquote: >-

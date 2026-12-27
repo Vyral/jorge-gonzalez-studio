@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   There are a few factors to consider to determine whether an area is a buyer’s
   market or seller’s market.
+publish_as_a_podcast: true
+episode_description: >-
+  There are a few factors to consider to determine whether an area is a buyer’s
+  market or seller’s market.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Buyer's+Market+vs.+Seller's+Market-+What's+the+Difference_.mp4
 pullquote: >-

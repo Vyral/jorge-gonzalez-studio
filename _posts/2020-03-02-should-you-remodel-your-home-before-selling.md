@@ -8,6 +8,11 @@ excerpt: >-
   If you’re planning on selling your home, don’t go remodeling your entire
   kitchen just yet. Here’s what you should really be focusing on when it comes
   to improvements.
+publish_as_a_podcast: true
+episode_description: >-
+  If you’re planning on selling your home, don’t go remodeling your entire
+  kitchen just yet. Here’s what you should really be focusing on when it comes
+  to improvements.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Should+You+Remodel+Your+Home+Before+Selling_.mp4
 pullquote: We want you to walk away with the highest net profit possible.

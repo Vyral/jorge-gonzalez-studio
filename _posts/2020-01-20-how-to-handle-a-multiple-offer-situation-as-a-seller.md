@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   From a seller’s perspective, what do you do if there’s a multiple-offer
   situation? Here’s a game plan for you.
+publish_as_a_podcast: true
+episode_description: >-
+  From a seller’s perspective, what do you do if there’s a multiple-offer
+  situation? Here’s a game plan for you.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/How+to+Handle+a+Multiple-Offer+Situation+as+a+Seller.mp4
 pullquote: >-

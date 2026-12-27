@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Do you need to sell your home during the COVID-19 pandemic? If so, here’s how
   we adapted our process to help you get it done.
+publish_as_a_podcast: true
+episode_description: >-
+  Do you need to sell your home during the COVID-19 pandemic? If so, here’s how
+  we adapted our process to help you get it done.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/How+to+Sell+a+Home+During+the+Pandemic.mp4
 pullquote: >-

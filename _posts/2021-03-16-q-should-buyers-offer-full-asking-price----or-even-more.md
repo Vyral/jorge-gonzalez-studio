@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   If you’re buying a home in a competitive market, multiple offers are often a
   reality. Here’s how you can stand out to make sure you get the home you want.
+publish_as_a_podcast: true
+episode_description: >-
+  If you’re buying a home in a competitive market, multiple offers are often a
+  reality. Here’s how you can stand out to make sure you get the home you want.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/How+to+Handle+Multiple+Offers+as+a+Buyer.mp4
 pullquote: A low appraisal gives buyers more negotiation power.

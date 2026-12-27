@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Real Estate
 excerpt: This is how the adverse market refinance fee could impact you soon.
+publish_as_a_podcast: true
+episode_description: This is how the adverse market refinance fee could impact you soon.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Q-+How+Will+the+Upcoming+Refinance+Fee+Affect+You_.mp4
 pullquote: >-

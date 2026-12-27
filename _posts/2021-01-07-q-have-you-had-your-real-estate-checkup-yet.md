@@ -5,6 +5,8 @@ date: 2024-01-09 05:00:00
 tags:
   - Real Estate
 excerpt: Now’s the time to conduct a real estate checkup for 2023.
+publish_as_a_podcast: true
+episode_description: Now’s the time to conduct a real estate checkup for 2023.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Q_+Have+You+Had+Your+Real+Estate+Checkup+Yet_.mp4
 pullquote:

@@ -11,6 +11,11 @@ excerpt: >-
   Today I’ll explain the pandemic’s impact on your mortgage, the difference
   between a mortgage forbearance and a payment deferral, and other questions our
   friends, family and clients have had.
+publish_as_a_podcast: true
+episode_description: >-
+  Today I’ll explain the pandemic’s impact on your mortgage, the difference
+  between a mortgage forbearance and a payment deferral, and other questions our
+  friends, family and clients have had.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/How+COVID-19+Affects+Your+Mortgage.mp4
 pullquote:

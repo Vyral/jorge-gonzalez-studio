@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   If you’re trying to sell your home for top dollar, you’ll want to pay
   attention to two rooms in particular.
+publish_as_a_podcast: true
+episode_description: >-
+  If you’re trying to sell your home for top dollar, you’ll want to pay
+  attention to two rooms in particular.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Which+Two+Rooms+Impact+Your+Sale+the+Most_.mp4
 pullquote: It’s very popular nowadays to have an open kitchen concept.

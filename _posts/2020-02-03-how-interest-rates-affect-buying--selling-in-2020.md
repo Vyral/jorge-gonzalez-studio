@@ -8,6 +8,10 @@ tags:
 excerpt: >-
   If you’re interested in finding out where mortgage rates will go in 2020,
   here’s what you need to know.
+publish_as_a_podcast: true
+episode_description: >-
+  If you’re interested in finding out where mortgage rates will go in 2020,
+  here’s what you need to know.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/How+Interest+Rates+Affect+Buying+%26+Selling+in+2020.mp4
 pullquote: The federal funds rate rarely has a direct impact on mortgage rates.

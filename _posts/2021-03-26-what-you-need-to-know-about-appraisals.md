@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Home Seller Tips
 excerpt: What in the world is going on with appraisals these days?
+publish_as_a_podcast: true
+episode_description: What in the world is going on with appraisals these days?
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/What+You+Need+to+Know+About+Appraisals.mp4
 pullquote:

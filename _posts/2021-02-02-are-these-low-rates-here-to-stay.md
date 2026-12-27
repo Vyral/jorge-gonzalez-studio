@@ -5,6 +5,8 @@ date: 2021-02-02 19:25:00
 tags:
   - Home Buyer Tips
 excerpt: Here’s why I think rates will remain low in 2021—but not long after.
+publish_as_a_podcast: true
+episode_description: Here’s why I think rates will remain low in 2021—but not long after.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Are+These+Low+Rates+Here+to+Stay_.mp4
 pullquote:

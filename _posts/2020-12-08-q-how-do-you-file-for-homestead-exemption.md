@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Real Estate
 excerpt: Here’s what you need to know if you’re filing for homestead exemption.
+publish_as_a_podcast: true
+episode_description: Here’s what you need to know if you’re filing for homestead exemption.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Q_+How+Do+You+File+for+Homestead+Exemption_.mp4
 pullquote: >-

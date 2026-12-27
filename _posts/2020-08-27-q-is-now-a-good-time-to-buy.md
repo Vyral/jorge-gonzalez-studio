@@ -5,6 +5,8 @@ date: 2020-08-27 16:41:00
 tags:
   - Home Buyer Tips
 excerpt: Here are my thoughts on whether now is a good time for buyers to act.
+publish_as_a_podcast: true
+episode_description: Here are my thoughts on whether now is a good time for buyers to act.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Q-+Is+Now+a+Good+Time+to+Buy_.mp4
 pullquote:

@@ -5,6 +5,8 @@ date: 2020-07-28 19:23:00
 tags:
   - Market Update
 excerpt: 'A home like this selling quickly is the rule right now, not the exception.'
+publish_as_a_podcast: true
+episode_description: 'A home like this selling quickly is the rule right now, not the exception.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Jorge+Gonzalez+Hot+Market.mp4
 pullquote: 'Sellers, welcome to a fast ride.'

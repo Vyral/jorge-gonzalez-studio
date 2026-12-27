@@ -8,6 +8,10 @@ tags:
 excerpt: >-
   I’m sharing two home upgrades that you may enjoy but won’t bring a full return
   on investment.
+publish_as_a_podcast: true
+episode_description: >-
+  I’m sharing two home upgrades that you may enjoy but won’t bring a full return
+  on investment.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/2+Upgrades+That+Arent+Worth+It.mp4
 pullquote: 'If you want a pool, I recommend buying a house that already has one.'

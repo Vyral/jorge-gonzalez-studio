@@ -5,6 +5,8 @@ date: 2023-06-27 05:00:00
 tags:
   - Home Seller Tips
 excerpt: Here’s why home inspections are more than just a buying contingency.
+publish_as_a_podcast: true
+episode_description: Here’s why home inspections are more than just a buying contingency.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Jorge+Gonzalez/Q-+Why+Do+Sellers+Need+a+Pre-Listing+Inspection_.mp4
 pullquote: Preserve your negotiating power as a seller; get a pre-listing inspection.
