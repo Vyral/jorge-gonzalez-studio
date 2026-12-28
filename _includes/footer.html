@@ -9,7 +9,7 @@
 				</a>
 			</div>
 
-			{% if site.data.settings.hero.show_footer_link %}
+			{% if site.data.settings.hero.show_footer_link and site.data.settings.hero.button_text and site.data.settings.hero.button_text != "" %}
 			<div class="link">
 				<a href="{{ site.data.settings.hero.button_link }}"
 					aria-label="{{ site.data.settings.hero.button_text }}" target="_blank">
@@ -19,7 +19,7 @@
 			{% endif %}
 
 			{% for item in site.data.settings.sidebar_CTAs %}
-			{% if item.show_footer_link %}
+			{% if item.show_footer_link and item.title and item.title != "" %}
 			<div class="link">
 				<a href="{{ site.baseurl }}{{ item.url}}" aria-label="{{ item.title }}" target="_blank">
 					<p>{{ item.title}}</p>
@@ -79,13 +79,26 @@
 		</div>
 
 		<div class="contact-container">
+			{%- comment -%} No phone number: the booking link takes its place. A second number (phone_2) shows after the first. {%- endcomment -%}
+			{%- assign main_phone = site.data.settings.client.phone_display | default: "" | strip -%}
+			{%- assign second_phone = site.data.settings.client.phone_2 | default: "" | strip -%}
+			{%- assign booking_link = site.data.settings.client.phone_alternative_link | default: "" | strip %}
+			{% if main_phone != "" %}
 			<p class="contact-lead">
 				<strong>Want to talk to a person?</strong> Call us now at 
 					<a href="tel:{{ site.data.settings.client.phone_e164 }}" aria-label="Phone">
-						{{ site.data.settings.client.phone_display }}
+						{% if second_phone != "" and site.data.settings.client.phone_area %}{{ site.data.settings.client.phone_area }}: {% endif %}{{ site.data.settings.client.phone_display }}
 					</a> 
+					{% if second_phone != "" %}or <a href="tel:{{ second_phone | replace: ' ', '' }}" aria-label="Second phone">{% if site.data.settings.client.phone_area_2 %}{{ site.data.settings.client.phone_area_2 }}: {% endif %}{{ second_phone }}</a>{% endif %}
 					for a free, <span style="white-space: nowrap">no-obligation</span> consultation.
 			</p>
+			{% elsif booking_link != "" %}
+			<p class="contact-lead">
+				<strong>Want to talk to a person?</strong>
+					<a class="booking-link" href="{{ booking_link }}" target="_blank">{{ site.data.settings.client.phone_alternative_link_title | default: "Book a call" }}</a>
+					for a free, <span style="white-space: nowrap">no-obligation</span> consultation.
+			</p>
+			{% endif %}
 			<p>
 				<b>{{ site.data.settings.client.brand }}</b> |
 
@@ -110,17 +123,45 @@
 				{% endif %}
 				
 				{% if site.data.settings.client.license_number != null %}
-					License #{{ site.data.settings.client.license_number }} |
+					{%- comment -%} A number that already says what it is ("DRE # 0138…", "OR Lic: 2001…") is shown as written. {%- endcomment -%}
+					{%- assign first_license = site.data.settings.client.license_number | append: "" | split: "|" | first | default: "" %}
+					{% unless first_license contains "#" or first_license contains ":" %}License #{% endunless %}{{ site.data.settings.client.license_number }} |
 				{% endif %}
 
 				<a href="mailto:{{ site.data.settings.client.email }}" aria-label="Email">{{
 					site.data.settings.client.email }}</a>
 			</p>
+
+			{%- comment -%} Other offices, legal lines and extra logos: from the settings, nothing shows when there are none. {%- endcomment -%}
+			{% assign year = site.time | date: "%Y" %}
+			{% for office in site.data.settings.office_addresses %}
+			{% unless office.enabled == false %}
+			<p class="office">{% if office.location_name %}<b>{{ office.location_name }}:</b> {% endif %}{{ office.address }}{% if office.city %}, {{ office.city }}{% endif %}{% if office.state %}, {{ office.state }}{% endif %}{% if office.zip %} {{ office.zip }}{% endif %}</p>
+			{% endunless %}
+			{% endfor %}
+
+			{% for notice in site.data.settings.footer.notices %}
+			{% if notice.text and notice.enabled != false %}
+			<p class="notice">{% if notice.url and notice.url != "" %}<a href="{{ notice.url }}"{% unless notice.url contains "tel:" or notice.url contains "mailto:" %} target="_blank"{% endunless %}>{{ notice.text | replace: "[year]", year }}</a>{% else %}{{ notice.text | replace: "[year]", year }}{% endif %}</p>
+			{% endif %}
+			{% endfor %}
 		</div>
 
 		<div class="logo">
 			<img src="{{ site.baseurl }}{{ site.data.settings.images.footer_logo_path }}" alt="Company logo" loading="lazy" />
 		</div>
+
+		{%- assign extra_logos = "" -%}
+		{%- for item in site.data.settings.footer.logos -%}{%- if item.image and item.enabled != false -%}{%- assign extra_logos = "yes" -%}{%- endif -%}{%- endfor %}
+		{% if extra_logos == "yes" %}
+		<div class="extra-logos">
+			{% for item in site.data.settings.footer.logos %}
+			{% if item.image and item.enabled != false %}
+			{% if item.url and item.url != "" %}<a href="{{ item.url }}" target="_blank">{% endif %}<img src="{{ site.baseurl }}{{ item.image }}" alt="{{ item.name | default: 'Partner logo' | escape }}" loading="lazy" />{% if item.url and item.url != "" %}</a>{% endif %}
+			{% endif %}
+			{% endfor %}
+		</div>
+		{% endif %}
 
 		{% if site.data.settings.podcast.apple_podcast_link != null %}
 			<div class="podcasts">
